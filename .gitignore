@@ -1,0 +1,15 @@
+# Built place files (rebuild any time with: rojo build -o BlobHeist.rbxl)
+*.rbxl
+*.rbxlx
+
+# Roblox Studio lock files (exist while a place is open)
+*.rbxl.lock
+*.rbxlx.lock
+
+# Editor / tool files
+sourcemap.json
+.vscode/
+
+# Windows junk
+Thumbs.db
+desktop.ini

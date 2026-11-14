@@ -1,0 +1,33 @@
+{
+  "name": "BlobHeistPromo",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "$className": "ReplicatedStorage",
+      "Shared": {
+        "$path": "src/shared"
+      }
+    },
+    "ServerScriptService": {
+      "$className": "ServerScriptService",
+      "Server": {
+        "$path": "src/server"
+      },
+      "PromoSetup": {
+        "$path": "tests/PromoSetup.server.luau"
+      }
+    },
+    "StarterPlayer": {
+      "$className": "StarterPlayer",
+      "StarterPlayerScripts": {
+        "$className": "StarterPlayerScripts",
+        "Client": {
+          "$path": "src/client"
+        },
+        "PromoCamera": {
+          "$path": "tests/PromoCamera.client.luau"
+        }
+      }
+    }
+  }
+}
